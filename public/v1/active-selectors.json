@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated_at": "2026-12-16T08:32:29.697188+00:00",
+    "updated_at": "2026-12-16T21:03:04.746037+00:00",
     "count": 9
   },
   "selectors": [
@@ -11,10 +11,10 @@
       "primary_selector": "a[href*='/history']",
       "fallback_selector": "footer a[href*='history']",
       "resolved_tag": "a",
-      "resolved_classes": "relative z-2 flex items-center bg-transparent whitespace-nowrap focus:outline-none focus:ring-kumo-focus/50 focus-visible:ring-2 focus-visible:ring-kumo-brand cursor-pointer text-base my-0.5 hover:text-kumo-default aria-selected:text-kumo-default focus-visible:ring-inset px-2.5 rounded-md text-neutral-600 dark:text-neutral-400",
+      "resolved_classes": "rounded-md px-3 py-1.5 text-sm font-medium whitespace-nowrap text-kumo-default hover:bg-kumo-tint",
       "verification_status": "VERIFIED",
-      "content_hash": "77a2d29e2974731a66a6f25def23352b2bf653cbc2a89bbde0fd46932d5b1c9b",
-      "last_verified_utc": "2026-11-05T06:44:44.104071+00:00"
+      "content_hash": "210935fa7417578e8197ea474f3f1b1ea39c9318511f3bd30ab922e7799eb547",
+      "last_verified_utc": "2026-12-16T21:03:04.186177+00:00"
     },
     {
       "target_id": "cloudflare_status",
