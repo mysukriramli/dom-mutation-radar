@@ -1,5 +1,5 @@
 # DOM Mutation Radar Wire
-> Last Sync: 2026-12-30T06:22:46.879996+00:00 UTC
+> Last Sync: 2026-12-30T19:29:55.710713+00:00 UTC
 > Resilience Map: Active CSS & XPath selectors for autonomous browser-use agents.
 
 ## Verified Selector Map
